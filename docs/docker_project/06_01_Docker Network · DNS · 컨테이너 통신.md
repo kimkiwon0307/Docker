@@ -1,3 +1,6 @@
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7b09f970-9221-4fd3-ba45-8f7ae7e52a4f" />
+
+
 # Docker 6장 1교시 — Docker Network · DNS · 컨테이너 통신
 
 ## 1. Docker Network란?
